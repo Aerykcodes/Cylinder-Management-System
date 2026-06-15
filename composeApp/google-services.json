@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738035583514",
+    "project_id": "cylinder-management-24e4c",
+    "storage_bucket": "cylinder-management-24e4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738035583514:android:50a3c338034c9fc1bd1fa3",
+        "android_client_info": {
+          "package_name": "org.example.iosfirebasehope"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmNbZa-CKvJoC9BVccVKy7UHKCgrhg5qY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
